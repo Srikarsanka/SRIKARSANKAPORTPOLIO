@@ -1,0 +1,1024 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>SANKA SARAN SAI KRISHNA 
+    SRIKAR</title>
+  <meta
+    content="Portfolio of Sanka Srikar, a Full Stack Developer specializing in web development, AI/ML applications, and innovative solutions."
+    name="description" />
+  <!-- Tailwind CSS v3 CDN -->
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <!-- Google Fonts: Inter -->
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap"
+    rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              yellow: '#FAD93C',
+              offwhite: '#F5F2EA',
+              charcoal: '#1A1A1A',
+            },
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+          borderRadius: {
+            'brand': '8px',
+          }
+        }
+      }
+    }
+  </script>
+  <style data-purpose="custom-shapes">
+    /* Hexagon shape for the profile image container */
+    .hexagon-mask {
+      clip-path: polygon(25% 0%, 75% 0%, 100% 50%, 75% 100%, 25% 100%, 0% 50%);
+    }
+
+    /* Typewriter Animation CSS */
+    .animate-typing {
+      animation:
+        typing 3.5s steps(40, end),
+        blink-caret .75s step-end infinite;
+    }
+
+    @keyframes typing {
+      from {
+        width: 0
+      }
+
+      to {
+        width: 100%
+      }
+    }
+
+    @keyframes blink-caret {
+
+      from,
+      to {
+        border-color: transparent
+      }
+
+      50% {
+        border-color: #FACC15;
+      }
+
+      /* Tailwind brand-yellow */
+    }
+
+    /* Console Block Typing Animation */
+    @keyframes console-typing {
+      0% {
+        width: 0;
+      }
+
+      100% {
+        width: 100%;
+      }
+    }
+
+    /* Multi-line Terminal Typing */
+    @keyframes typing-line {
+      from {
+        width: 0;
+        border-right-color: #FACC15;
+      }
+
+      to {
+        width: 100%;
+        border-right-color: transparent;
+      }
+    }
+
+    @keyframes terminal-blink {
+
+      from,
+      to {
+        border-color: transparent
+      }
+
+      50% {
+        border-color: #FACC15;
+      }
+    }
+
+    @keyframes fade-in {
+      to {
+        opacity: 1;
+      }
+    }
+
+    /* Decorative wavy line animation */
+    .wavy-line {
+      stroke-dasharray: 1000;
+      stroke-dashoffset: 1000;
+      animation: draw 3s ease forwards;
+    }
+
+    @keyframes draw {
+      to {
+        stroke-dashoffset: 0;
+      }
+    }
+
+    /* Custom hover for the primary yellow button to match ref style */
+    .btn-primary-shadow {
+      box-shadow: 4px 4px 0px 0px rgba(26, 26, 26, 1);
+      transition: all 0.2s ease;
+    }
+
+    .btn-primary-shadow:hover {
+      box-shadow: 2px 2px 0px 0px rgba(26, 26, 26, 1);
+      transform: translate(2px, 2px);
+    }
+  </style>
+  <style data-purpose="animations">
+    .fade-in-up {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+    }
+
+    .fade-in-up.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+
+<body class="bg-brand-offwhite text-brand-charcoal font-sans antialiased">
+  <!-- BEGIN: MainHeader -->
+  <header class="fixed top-0 w-full z-50 bg-brand-offwhite/80 backdrop-blur-md">
+    <nav class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+      <div class="flex items-center gap-2">
+        <div class="w-8 h-8 rounded-full bg-brand-yellow flex items-center justify-center overflow-hidden">
+          <div class="w-full h-full bg-brand-charcoal translate-x-1/2"></div>
+        </div>
+        <span class="font-bold text-xl tracking-tight">SRIKAR</span>
+      </div>
+      <ul class="hidden md:flex items-center gap-8 font-medium text-sm uppercase tracking-wider">
+        <li><a class="hover:text-brand-yellow transition-colors border-b-2 border-brand-charcoal pb-1"
+            href="#home">Home</a></li>
+        <li><a class="hover:text-brand-yellow transition-colors pb-1" href="#about">About</a></li>
+        <li><a class="hover:text-brand-yellow transition-colors pb-1" href="#skills">Skills</a></li>
+        <li><a class="hover:text-brand-yellow transition-colors pb-1" href="#experience">Experience</a></li>
+        <li><a class="hover:text-brand-yellow transition-colors pb-1" href="#projects">Projects</a></li>
+      </ul>
+      <a class="bg-brand-charcoal text-white px-6 py-2.5 rounded-brand font-medium text-sm hover:bg-brand-charcoal/90 transition-all"
+        href="#contact">
+        Contact me
+      </a>
+    </nav>
+  </header>
+  <!-- END: MainHeader -->
+  <main class="pt-20">
+    <!-- BEGIN: HeroSection -->
+    <section class="min-h-screen flex items-center px-6 py-12" id="home">
+      <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <!-- Hero Content -->
+        <div class="order-2 lg:order-1">
+          <div class="flex items-center gap-3 mb-6">
+            <div class="h-[2px] w-12 bg-brand-charcoal"></div>
+            <span class="uppercase tracking-[0.2em] font-bold text-xs">Full Stack Developer</span>
+          </div>
+          <h1
+            class="text-5xl md:text-7xl font-extrabold leading-[1.1] mb-8 min-h-[140px] md:min-h-[160px] flex flex-col justify-center">
+            <span class="block">Hey, I'm</span>
+            <span class="text-brand-yellow inline-flex relative">
+              <span
+                class="animate-typing overflow-hidden whitespace-nowrap border-r-4 border-brand-yellow relative pb-2 pr-1">Sanka
+                Srikar</span>
+            </span>
+          </h1>
+          <p class="text-brand-charcoal/70 text-lg mb-10 max-w-lg leading-relaxed">
+            Crafting intuitive interfaces &amp; robust APIs with passion. Transforming complex problems into elegant
+            digital solutions.
+          </p>
+          <div class="flex flex-wrap items-center gap-6">
+            <a class="bg-brand-yellow px-8 py-4 rounded-brand font-bold btn-primary-shadow border-2 border-brand-charcoal"
+              href="#contact">
+              Let's talk with me
+            </a><a
+              class="flex items-center gap-2 px-8 py-4 rounded-brand font-bold border-2 border-brand-charcoal hover:bg-brand-charcoal hover:text-white transition-all"
+              href="https://drive.google.com/file/d/1yoVP_VbuH_hGz43RGm5sx3RtwxMoFqzK/view?usp=sharing" target="_blank">
+              Download Resume
+              <svg fill="currentColor" height="20" viewbox="0 0 256 256" width="20" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M224,144v64a8,8,0,0,1-8,8H40a8,8,0,0,1-8-8V144a8,8,0,0,1,16,0v56H208V144a8,8,0,0,1,16,0Zm-101.66,37.66a8,8,0,0,0,11.32,0l40-40a8,8,0,0,0-11.32-11.32L136,156.69V40a8,8,0,0,0-16,0V156.69L93.66,130.34a8,8,0,0,0-11.32,11.32Z">
+                </path>
+              </svg>
+            </a>
+            <a class="flex items-center gap-2 font-bold group" href="#projects">
+              Portfolio
+              <span class="bg-brand-charcoal text-white p-1 rounded-sm group-hover:rotate-45 transition-transform">
+                <svg fill="currentColor" height="16" viewbox="0 0 256 256" width="16"
+                  xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z">
+                  </path>
+                </svg>
+              </span>
+            </a>
+          </div>
+          <div class="mt-20 grid grid-cols-2 gap-8">
+            <div>
+              <div class="text-4xl font-extrabold mb-1">4+</div>
+              <div class="text-sm text-brand-charcoal/60">Major Projects</div>
+              <div class="mt-4">
+                <svg fill="none" height="20" viewbox="0 0 120 20" width="120" xmlns="http://www.w3.org/2000/svg">
+                  <path class="wavy-line"
+                    d="M0 10C10 0 20 20 30 10C40 0 50 20 60 10C70 0 80 20 90 10C100 0 110 20 120 10" stroke="#1A1A1A"
+                    stroke-width="2"></path>
+                </svg>
+              </div>
+            </div>
+            <div>
+              <div class="text-4xl font-extrabold mb-1">2</div>
+              <div class="text-sm text-brand-charcoal/60">Certifications</div>
+            </div>
+          </div>
+        </div>
+        <!-- Hero Visuals -->
+        <div class="order-1 lg:order-2 relative flex justify-center">
+          <div class="relative w-full max-w-md lg:max-w-xl">
+            <!-- Hexagon Frame -->
+            <div class="hexagon-mask bg-brand-yellow w-full aspect-[0.86] relative overflow-hidden">
+              <!-- Using placeholder as instructed if image not provided. Ref image looks like a headshot. -->
+              <img alt="Profile" class="w-full h-full object-cover grayscale mix-blend-multiply"
+                src="https://res.cloudinary.com/djha4r2ys/image/upload/v1772209913/511ee025-64c6-42e8-8ed8-3637b223391a_qfpzmu.png" />
+              <!-- Video Play Button Overlay Style from ref -->
+              <div class="absolute top-1/2 left-0 -translate-y-1/2 -translate-x-12 z-20">
+                <div class="relative w-32 h-32 flex items-center justify-center">
+                  <svg class="absolute animate-[spin_10s_linear_infinite]" height="128" viewbox="0 0 100 100"
+                    width="128">
+                    <path d="M 50, 50 m -37, 0 a 37,37 0 1,1 74,0 a 37,37 0 1,1 -74,0" fill="transparent"
+                      id="circlePath"></path>
+                    <text fill="currentColor" font-size="8" font-weight="bold">
+                      <textpath spacing="auto" xlink:href="#circlePath">GET IN TOUCH * THANKS FOR SCROLLING *
+                      </textpath>
+                    </text>
+                  </svg>
+                  <div class="bg-white rounded-full p-4 shadow-lg">
+                    <svg fill="currentColor" height="24" viewbox="0 0 256 256" width="24"
+                      xmlns="http://www.w3.org/2000/svg">
+                      <path
+                        d="M240,128a15.74,15.74,0,0,1-7.6,13.51L88.32,229.75a16,16,0,0,1-24.32-13.51V40a16,16,0,0,1,24.32-13.51L232.4,114.49A15.74,15.74,0,0,1,240,128Z">
+                      </path>
+                    </svg>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Floating Text Reference -->
+            <div class="absolute top-10 right-0 max-w-[120px] text-[10px] leading-tight font-medium opacity-60">
+              People ignore design that ignores people"
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- END: HeroSection -->
+    <!-- BEGIN: AboutSection -->
+    <section class="py-24 px-6 bg-white" id="about">
+      <div class="max-w-7xl mx-auto">
+        <div class="grid lg:grid-cols-2 gap-16 items-center">
+          <div class="space-y-6">
+            <h2 class="text-4xl font-extrabold">About Me</h2>
+            <p class="text-lg text-brand-charcoal/70 leading-relaxed">
+              Passionate developer crafting digital experiences that blend technical precision with emotional
+              engagement. I'm a final-year Computer Science student at Sathyabama Institute, with hands-on experience in
+              modern web technologies.
+            </p>
+            <p class="text-lg text-brand-charcoal/70 leading-relaxed">
+              Currently working on a SaaS HR Management System at Innayam Innovations while completing my final year
+              project - an AI-powered Virtual Classroom platform. My passion lies in building applications that not only
+              function flawlessly but also create meaningful user experiences.
+            </p>
+            <div class="pt-4">
+              <div class="flex items-center gap-4">
+                <span class="font-bold">Follow me:</span>
+                <div class="h-[1px] w-12 bg-brand-charcoal/30"></div>
+                <div class="flex gap-4">
+                  <a class="w-8 h-8 rounded-full border border-brand-charcoal/20 flex items-center justify-center hover:bg-brand-yellow hover:border-brand-yellow transition-all"
+                    href="https://linkedin.com/in/srikar-sanka-987104294" target="_blank" aria-label="GitHub">
+                    <svg fill="currentColor" height="16" viewbox="0 0 256 256" width="16"
+                      xmlns="http://www.w3.org/2000/svg">
+                      <path
+                        d="M216,40H40A16,16,0,0,0,24,56V200a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40ZM88,192H64V112H88v80ZM76,101.33A14.67,14.67,0,1,1,90.67,86.67,14.67,14.67,0,0,1,76,101.33ZM192,192H168V154.67c0-8.8-5.6-10.67-8-10.67s-8,1.87-8,10.67V192H128V112h24v11.52c4.27-5.87,11.2-11.52,21.33-11.52,18.13,0,18.67,16,18.67,29.33V192Z">
+                      </path>
+                    </svg>
+                  </a>
+                  <a class="w-8 h-8 rounded-full border border-brand-charcoal/20 flex items-center justify-center hover:bg-brand-yellow hover:border-brand-yellow transition-all"
+                    href="https://github.com/Srikarsanka" target="_blank" aria-label="LinkedIn">
+                    <svg fill="currentColor" height="16" viewbox="0 0 256 256" width="16"
+                      xmlns="http://www.w3.org/2000/svg">
+                      <path
+                        d="M208,32H48A16,16,0,0,0,32,48V208a16,16,0,0,0,16,16H208a16,16,0,0,0,16-16V48A16,16,0,0,0,208,32ZM172,160a44,44,0,1,1-44-44A44,44,0,0,1,172,160Z">
+                      </path>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="bg-brand-charcoal rounded-brand p-8 relative overflow-hidden">
+            <div class="absolute top-4 left-4 flex gap-2 group/dots">
+              <div
+                class="w-3 h-3 rounded-full bg-red-500 cursor-pointer flex items-center justify-center transition-all duration-300 hover:bg-red-600 hover:scale-110">
+                <span
+                  class="text-black/60 text-[8px] font-bold opacity-0 group-hover/dots:opacity-100 transition-opacity">x</span>
+              </div>
+              <div
+                class="w-3 h-3 rounded-full bg-yellow-500 cursor-pointer flex items-center justify-center transition-all duration-300 hover:bg-yellow-600 hover:scale-110">
+                <span
+                  class="text-black/50 text-[10px] font-bold leading-none opacity-0 group-hover/dots:opacity-100 transition-opacity">-</span>
+              </div>
+              <div
+                class="w-3 h-3 rounded-full bg-green-500 cursor-pointer flex items-center justify-center transition-all duration-300 hover:bg-green-600 hover:scale-110">
+                <span
+                  class="text-black/50 text-[8px] font-bold opacity-0 group-hover/dots:opacity-100 transition-opacity flex items-center justify-center">
+                  <svg width="6" height="6" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M0 0H4L2.5 1.5L4.5 3.5L3.5 4.5L1.5 2.5L0 4V0ZM10 10H6L7.5 8.5L5.5 6.5L6.5 5.5L8.5 7.5L10 6V10Z"
+                      fill="currentColor" />
+                  </svg>
+                </span>
+              </div>
+            </div>
+            <div class="relative w-full overflow-hidden pt-6 group/terminal">
+              <!-- Glow effect on hover -->
+              <div
+                class="absolute inset-0 bg-brand-yellow/5 blur-xl rounded-full opacity-0 group-hover/terminal:opacity-100 transition-opacity duration-700 pointer-events-none">
+              </div>
+
+              <div
+                class="font-mono text-[13px] sm:text-sm leading-relaxed relative z-10 transition-transform duration-500 group-hover/terminal:translate-x-1">
+                <!-- Line 1 -->
+                <div class="overflow-hidden whitespace-nowrap border-r-[3px] border-transparent mb-1"
+                  style="width: 0; animation: typing-line 1s steps(20, end) forwards;">
+                  <span class="text-brand-yellow">const</span> <span class="text-white font-bold">developer</span> <span
+                    class="text-brand-charcoal/60">=</span> <span class="text-brand-yellow/80">{</span>
+                </div>
+                <!-- Line 2 -->
+                <div class="overflow-hidden whitespace-nowrap border-r-[3px] border-transparent mb-1"
+                  style="width: 0; animation: typing-line 1s steps(20, end) 1s forwards;">
+                  &nbsp;&nbsp;<span class="text-brand-charcoal/50">name:</span> <span class="text-green-400">"Sanka
+                    Srikar"</span><span class="text-brand-charcoal/60">,</span>
+                </div>
+                <!-- Line 3 -->
+                <div class="overflow-hidden whitespace-nowrap border-r-[3px] border-transparent mb-1"
+                  style="width: 0; animation: typing-line 1.2s steps(25, end) 2s forwards;">
+                  &nbsp;&nbsp;<span class="text-brand-charcoal/50">role:</span> <span class="text-green-400">"Full Stack
+                    Developer"</span><span class="text-brand-charcoal/60">,</span>
+                </div>
+                <!-- Line 4 -->
+                <div class="overflow-hidden whitespace-nowrap border-r-[3px] border-transparent mb-1"
+                  style="width: 0; animation: typing-line 1.5s steps(30, end) 3.2s forwards;">
+                  &nbsp;&nbsp;<span class="text-brand-charcoal/50">passions:</span> <span
+                    class="text-brand-yellow/80">[</span><span class="text-green-400">"Impact"</span><span
+                    class="text-brand-charcoal/60">,</span> <span class="text-green-400">"UX/UI"</span><span
+                    class="text-brand-yellow/80">]</span><span class="text-brand-charcoal/60">,</span>
+                </div>
+                <!-- Line 5 -->
+                <div class="overflow-hidden whitespace-nowrap border-r-[3px] border-brand-yellow mb-1"
+                  style="width: 0; animation: typing-line 1.2s steps(25, end) 4.7s forwards, terminal-blink .75s step-end infinite;">
+                  &nbsp;&nbsp;<span class="text-brand-charcoal/50">status:</span> <span class="text-green-400">"Building
+                    Real Solutions"</span>
+                </div>
+                <!-- Line 6 -->
+                <div
+                  class="overflow-hidden whitespace-nowrap border-r-[3px] border-transparent opacity-0 text-brand-yellow/80"
+                  style="animation: fade-in 0.1s 5.9s forwards;">
+                  }
+                </div>
+              </div>
+            </div>
+
+            <!-- Floating tags -->
+            <div class="mt-12 flex flex-wrap gap-2 relative z-10">
+              <span
+                class="bg-white/10 text-white/90 px-4 py-2 rounded-brand text-xs font-semibold cursor-pointer hover:bg-white hover:text-brand-charcoal hover:scale-110 transition-all duration-300 hover:shadow-lg hover:-translate-y-1">AI/ML</span>
+              <span
+                class="bg-white/10 text-white/90 px-4 py-2 rounded-brand text-xs font-semibold cursor-pointer hover:bg-white hover:text-brand-charcoal hover:scale-110 transition-all duration-300 hover:shadow-lg hover:-translate-y-1"
+                style="transition-delay: 50ms;">Web Development</span>
+              <span
+                class="bg-white/10 text-white/90 px-4 py-2 rounded-brand text-xs font-semibold cursor-pointer hover:bg-white hover:text-brand-charcoal hover:scale-110 transition-all duration-300 hover:shadow-lg hover:-translate-y-1"
+                style="transition-delay: 100ms;">SaaS</span>
+              <span
+                class="bg-brand-yellow text-brand-charcoal px-4 py-2 rounded-brand text-xs font-bold cursor-pointer hover:bg-white hover:text-brand-charcoal hover:scale-110 transition-all duration-300 hover:shadow-lg hover:-translate-y-1 animate-pulse">+</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- END: AboutSection -->
+    <!-- BEGIN: SkillsSection -->
+    <section class="py-24 px-6 bg-brand-offwhite" id="skills">
+      <div class="max-w-7xl mx-auto">
+        <div class="text-center mb-16">
+          <h2 class="text-4xl font-extrabold mb-4">Technical <span class="text-brand-yellow">Skills</span></h2>
+          <p class="text-brand-charcoal/60">Mastery across the full stack development spectrum</p>
+        </div>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <!-- Frontend -->
+          <div class="bg-white p-8 rounded-brand shadow-sm border border-brand-charcoal/5">
+            <div class="bg-brand-offwhite w-12 h-12 rounded-brand flex items-center justify-center mb-6">
+              <svg fill="currentColor" height="24" viewbox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M69.66,186.34a8,8,0,0,1-11.32,11.32l-48-48a8,8,0,0,1,0-11.32l48-48a8,8,0,0,1,11.32,11.32L27.31,144ZM245.66,138.34l-48-48a8,8,0,0,0-11.32,11.32L228.69,144l-42.35,42.34a8,8,0,0,0,11.32,11.32l48-48a8,8,0,0,0,0-11.32ZM162.73,32.48a8,8,0,0,0-10.25,4.79l-64,176a8,8,0,0,0,4.79,10.25,8.14,8.14,0,0,0,2.73.48,8,8,0,0,0,7.52-5.27l64-176A8,8,0,0,0,162.73,32.48Z">
+                </path>
+              </svg>
+            </div>
+            <h3 class="font-bold text-lg mb-4">Frontend</h3>
+            <ul class="space-y-3 text-sm font-medium">
+  <li>HTML/CSS</li>
+  <li>JavaScript</li>
+  <li>Angular</li>
+  <li>Tailwind CSS</li>
+</ul>
+          </div>
+          <!-- Backend -->
+          <div class="bg-white p-8 rounded-brand shadow-sm border border-brand-charcoal/5">
+            <div class="bg-brand-offwhite w-12 h-12 rounded-brand flex items-center justify-center mb-6">
+              <svg fill="currentColor" height="24" viewbox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M48,176H112a8,8,0,0,1,0,16H48a8,8,0,0,1,0-16Zm160,0H176a8,8,0,0,0,0,16h32a8,8,0,0,0,0-16ZM48,112H112a8,8,0,0,1,0,16H48a8,8,0,0,1,0-16Zm160,0H176a8,8,0,0,0,0,16h32a8,8,0,0,0,0-16ZM48,48H112a8,8,0,0,1,0,16H48a8,8,0,0,1,0-16Zm160,0H176a8,8,0,0,0,0,16h32a8,8,0,0,0,0-16Z">
+                </path>
+              </svg>
+            </div>
+            <h3 class="font-bold text-lg mb-4">Backend</h3>
+            <ul class="space-y-3 text-sm font-medium">
+  <li>Node.js</li>
+  <li>Express.js</li>
+  <li>Python</li>
+  <li>PHP</li>
+</ul>
+          </div>
+          <!-- Databases -->
+          <div class="bg-white p-8 rounded-brand shadow-sm border border-brand-charcoal/5">
+            <div class="bg-brand-offwhite w-12 h-12 rounded-brand flex items-center justify-center mb-6">
+              <svg fill="currentColor" height="24" viewbox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M128,152c-47.53,0-80,18.06-80,40s32.47,40,80,40,80-18.06,80-40S175.53,152,128,152Zm0,64c-35.15,0-64-11.89-64-24s28.85-24,64-24,64,11.89,64,24S163.15,216,128,216Zm64-88c-11.16,6.33-28.82,12-64,12s-52.84-5.67-64-12V104c11.16,6.33,28.82,12,64,12s52.84-5.67,64-12v24Zm0-48c-11.16,6.33-28.82,12-64,12s-52.84-5.67-64-12V56c11.16,6.33,28.82,12,64,12s52.84-5.67,64-12V80Z">
+                </path>
+              </svg>
+            </div>
+            <h3 class="font-bold text-lg mb-4">Databases</h3>
+            <ul class="space-y-3 text-sm font-medium">
+  <li>MongoDB</li>
+  <li>MySQL</li>
+</ul>
+          </div>
+          <!-- Tools -->
+          <div class="bg-white p-8 rounded-brand shadow-sm border border-brand-charcoal/5">
+            <div class="bg-brand-offwhite w-12 h-12 rounded-brand flex items-center justify-center mb-6">
+              <svg fill="currentColor" height="24" viewbox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M227.31,73.37,182.63,28.69a16,16,0,0,0-22.63,0L32.69,156.05a16,16,0,0,0,0,22.63L77.37,223.3a16,16,0,0,0,22.63,0L227.31,96a16,16,0,0,0,0-22.63ZM88.69,212,44,167.31,155.31,56,200,100.69Z">
+                </path>
+              </svg>
+            </div>
+            <h3 class="font-bold text-lg mb-4">Tools &amp; More</h3>
+            <ul class="space-y-3 text-sm font-medium">
+  <li>Git</li>
+  <li>REST APIs</li>
+</ul>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- END: SkillsSection -->
+    <!-- BEGIN: ExperienceSection -->
+    <section class="py-24 px-6 bg-white" id="experience">
+      <div class="max-w-7xl mx-auto">
+        <div class="text-center mb-16">
+          <h2 class="text-4xl font-extrabold mb-4">Experience &amp; <span class="text-brand-yellow">Education</span>
+          </h2>
+          <p class="text-brand-charcoal/60">My professional journey and academic background</p>
+        </div>
+        <div class="grid lg:grid-cols-2 gap-12">
+          <!-- Experience -->
+          <div>
+            <h3 class="font-bold text-2xl mb-8 flex items-center gap-3">
+              <svg fill="currentColor" height="24" viewbox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M216,40H176V32a24,24,0,0,0-24-24H104A24,24,0,0,0,80,32v8H40A16,16,0,0,0,24,56V192a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40ZM96,32a8,8,0,0,1,8-8h48a8,8,0,0,1,8,8v8H96ZM216,56v48H40V56ZM40,192V120H216v72Z">
+                </path>
+              </svg> Work Experience
+            </h3>
+            <div class="space-y-8 pl-4 border-l-2 border-brand-charcoal/10 relative">
+              <div class="absolute -left-px top-0 w-0.5 h-full bg-brand-charcoal/10"></div>
+              <div class="relative fade-in-up group cursor-pointer transition-all duration-500 hover:-translate-y-2">
+                <div
+                  class="absolute -inset-4 bg-brand-charcoal/[0.02] rounded-xl opacity-0 group-hover:opacity-100 transition-opacity duration-500 -z-10">
+                </div>
+                <div
+                  class="absolute -left-[21px] top-1.5 w-3 h-3 bg-brand-yellow rounded-full ring-4 ring-white shadow-sm z-10 transition-transform duration-500 group-hover:scale-[1.5] group-hover:bg-brand-charcoal">
+                </div>
+                <h4 class="font-bold text-lg group-hover:text-brand-yellow transition-colors duration-300">SaaS HR
+                  Management System Developer</h4>
+                <p class="text-sm font-semibold text-brand-yellow mb-2">Innayam Innovations</p>
+                <p class="text-brand-charcoal/70 text-sm leading-relaxed">Building Logon - an Employee & HR Management
+                  System with secure authentication, role-based access, responsive UI with React & Tailwind, and
+                  scalable backend with Node.js, Express, and PostgreSQL.</p>
+              </div>
+              <div
+                class="relative fade-in-up group cursor-pointer transition-all duration-500 hover:-translate-y-2 mt-12"
+                style="transition-delay: 100ms;">
+                <div
+                  class="absolute -inset-4 bg-brand-charcoal/[0.02] rounded-xl opacity-0 group-hover:opacity-100 transition-opacity duration-500 -z-10">
+                </div>
+                <div
+                  class="absolute -left-[21px] top-1.5 w-3 h-3 bg-brand-charcoal/20 rounded-full ring-4 ring-white shadow-sm z-10 transition-transform duration-500 group-hover:scale-[1.5] group-hover:bg-brand-yellow">
+                </div>
+                <h4 class="font-bold text-lg group-hover:text-brand-yellow transition-colors duration-300">IT and ERP
+                  Intern <span
+                    class="text-xs font-normal text-brand-charcoal/40 ml-2 border border-brand-charcoal/10 px-2 py-0.5 rounded-full transition-colors duration-300 group-hover:border-brand-yellow/30 group-hover:text-brand-charcoal/70">2025</span>
+                </h4>
+                <p
+                  class="text-sm font-semibold text-brand-charcoal/60 mb-2 transition-colors duration-300 group-hover:text-brand-charcoal/80">
+                  RINL (Vizag Steel Plant)</p>
+                <p class="text-brand-charcoal/70 text-sm leading-relaxed">Worked on core ERP modules (MM & PP), assisted
+                  in business process optimization, analyzed system performance, and ensured seamless integration with
+                  existing infrastructure.</p>
+              </div>
+            </div>
+          </div>
+          <!-- Education -->
+          <div>
+            <h3 class="font-bold text-2xl mb-8 flex items-center gap-3">
+              <svg fill="currentColor" height="24" viewbox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M251.76,88.94l-120-64a8,8,0,0,0-7.52,0l-120,64a8,8,0,0,0,0,14.12L32,117.87v48.42a15.91,15.91,0,0,0,4.06,10.65C49.16,191.53,78.51,216,128,216s78.84-24.47,91.94-39.06A15.91,15.91,0,0,0,224,166.29V117.87l27.76-14.81a8,8,0,0,0,0-14.12ZM128,42.06l106.66,56.88L128,155.83,21.34,98.94ZM208,166.29c-11.75,12.78-38.63,33.71-80,33.71s-68.25-20.93-80-33.71V126.4L124.24,167a8,8,0,0,0,7.52,0l76.24-40.6Z">
+                </path>
+              </svg> Education
+            </h3>
+            <div class="space-y-8 pl-4 border-l-2 border-brand-charcoal/10 relative">
+              <div class="absolute -left-px top-0 w-0.5 h-full bg-brand-charcoal/10"></div>
+              <div class="relative fade-in-up group cursor-pointer transition-all duration-500 hover:-translate-y-2">
+                <div
+                  class="absolute -inset-4 bg-brand-charcoal/[0.02] rounded-xl opacity-0 group-hover:opacity-100 transition-opacity duration-500 -z-10">
+                </div>
+                <div
+                  class="absolute -left-[21px] top-1.5 w-3 h-3 bg-brand-yellow rounded-full ring-4 ring-white shadow-sm z-10 transition-transform duration-500 group-hover:scale-[1.5] group-hover:bg-brand-charcoal">
+                </div>
+                <h4 class="font-bold text-lg group-hover:text-brand-yellow transition-colors duration-300">BE Computer
+                  Science <span
+                    class="text-xs font-normal text-brand-charcoal/40 ml-2 border border-brand-charcoal/10 px-2 py-0.5 rounded-full transition-colors duration-300 group-hover:border-brand-yellow/30 group-hover:text-brand-charcoal/70">2022-2026</span>
+                </h4>
+                <p class="text-sm font-semibold text-brand-yellow mb-2">Sathyabama Institute of Science & Technology</p>
+                <p class="text-brand-charcoal/70 text-sm leading-relaxed mb-3">Specializing in full stack development,
+                  AI/ML applications, and modern web technologies. Currently in final year with focus on real-world
+                  project implementation.</p>
+                <div class="flex flex-wrap gap-2 text-xs">
+                  <span
+                    class="bg-brand-charcoal/5 px-2 py-1 rounded-sm transition-colors duration-300 group-hover:bg-brand-yellow/20">Full
+                    Stack</span>
+                  <span
+                    class="bg-brand-charcoal/5 px-2 py-1 rounded-sm transition-colors duration-300 group-hover:bg-brand-yellow/20">AI/ML</span>
+                </div>
+              </div>
+              <div
+                class="relative fade-in-up group cursor-pointer transition-all duration-500 hover:-translate-y-2 mt-12"
+                style="transition-delay: 100ms;">
+                <div
+                  class="absolute -inset-4 bg-brand-charcoal/[0.02] rounded-xl opacity-0 group-hover:opacity-100 transition-opacity duration-500 -z-10">
+                </div>
+                <div
+                  class="absolute -left-[21px] top-1.5 w-3 h-3 bg-brand-charcoal/20 rounded-full ring-4 ring-white shadow-sm z-10 transition-transform duration-500 group-hover:scale-[1.5] group-hover:bg-brand-yellow">
+                </div>
+                <h4 class="font-bold text-lg group-hover:text-brand-yellow transition-colors duration-300">
+                  Certifications</h4>
+                <div class="space-y-2 mt-3">
+                  <div
+                    class="bg-brand-offwhite p-3 rounded-brand flex items-center gap-3 transition-transform duration-300 group-hover:translate-x-2 group-hover:shadow-sm">
+                    <svg class="text-brand-yellow transition-transform duration-500 group-hover:rotate-12"
+                      fill="currentColor" height="16" viewbox="0 0 256 256" width="16"
+                      xmlns="http://www.w3.org/2000/svg">
+                      <path d="M224,128a96,96,0,1,1-96-96A96,96,0,0,1,224,128Z"></path>
+                    </svg>
+                    <div>
+                      <p class="font-semibold text-sm">Full-Stack Development</p>
+                      <p class="text-xs text-brand-charcoal/60">Sathyabama Institute</p>
+                    </div>
+                  </div>
+                  <div
+                    class="bg-brand-offwhite p-3 rounded-brand flex items-center gap-3 transition-transform duration-300 delay-75 group-hover:translate-x-2 group-hover:shadow-sm">
+                    <svg class="text-brand-yellow transition-transform duration-500 group-hover:-rotate-12"
+                      fill="currentColor" height="16" viewbox="0 0 256 256" width="16"
+                      xmlns="http://www.w3.org/2000/svg">
+                      <path d="M224,128a96,96,0,1,1-96-96A96,96,0,0,1,224,128Z"></path>
+                    </svg>
+                    <div>
+                      <p class="font-semibold text-sm">Full-Stack Development</p>
+                      <p class="text-xs text-brand-charcoal/60">Algox-Fusion</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- END: ExperienceSection -->
+    <!-- BEGIN: ProjectsSection -->
+    <section class="py-24 px-6 bg-white" id="projects">
+      <div class="max-w-7xl mx-auto">
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
+          <div>
+            <h2 class="text-4xl font-extrabold mb-4">Selected <span class="text-brand-yellow">Work</span></h2>
+            <p class="text-brand-charcoal/60">Real-world systems built with scalability and user-centered design</p>
+          </div>
+          <a class="text-sm font-bold border-b-2 border-brand-yellow pb-1 hover:text-brand-yellow transition-colors"
+            href="#">View All Projects</a>
+        </div>
+        <div class="space-y-12">
+          <!-- Project 1 -->
+          <div
+            class="group bg-brand-offwhite rounded-brand overflow-hidden grid lg:grid-cols-2 gap-0 border border-brand-charcoal/5">
+            <div class="p-12 flex flex-col justify-center">
+              <div class="uppercase tracking-widest font-bold text-xs text-brand-charcoal/40 mb-4">Featured Project
+              </div>
+              <h3 class="text-3xl font-extrabold mb-6">Orbit AI Classroom</h3>
+              <p class="text-brand-charcoal/70 mb-8 leading-relaxed">
+                Built a real-time virtual classroom with face recognition authentication, WebRTC live video, emotion
+                analysis, and automated attendance dashboards. Solving the problem of engagement tracking and automated
+                attendance management in traditional online learning.
+              </p>
+              <div class="flex flex-wrap gap-2 mb-8">
+                <span class="bg-white px-3 py-1 rounded-brand text-xs font-semibold">Angular</span>
+                <span class="bg-white px-3 py-1 rounded-brand text-xs font-semibold">Node.js</span>
+                <span class="bg-white px-3 py-1 rounded-brand text-xs font-semibold">WebRTC</span>
+              </div>
+              <a class="inline-flex items-center gap-2 font-bold group-hover:text-brand-yellow transition-colors"
+                href="https://orbit-zqsz.vercel.app/" target="_blank">
+                View Live Demo
+                <svg fill="currentColor" height="20" viewbox="0 0 256 256" width="20"
+                  xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L204.69,128,138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z">
+                  </path>
+                </svg>
+              </a>
+            </div>
+            <div
+              class="bg-[radial-gradient(rgba(26,26,26,0.1)_1px,transparent_1px)] [background-size:16px_16px] bg-brand-charcoal/[0.02] lg:aspect-auto h-72 lg:h-auto flex items-center justify-center p-8 lg:p-12 relative z-0">
+              <div class="relative w-full aspect-video max-w-md mx-auto">
+                <div
+                  class="project-card cursor-pointer hover:!scale-[1.05] absolute inset-0 bg-white rounded-brand shadow-md transition-all duration-700 ease-[cubic-bezier(0.25,1,0.5,1)] group-hover:translate-x-8 group-hover:-translate-y-4 group-hover:rotate-[6deg] opacity-0 group-hover:opacity-100 p-1.5 border border-brand-charcoal/10">
+                  <img
+                    src="https://res.cloudinary.com/dnevq4wek/image/upload/v1769101940/Screenshot_2026-01-22_224033_bqkf0h.png"
+                    class="w-full h-full object-cover object-top rounded-sm" />
+                </div>
+                <div
+                  class="project-card cursor-pointer hover:!scale-[1.05] absolute inset-0 bg-white rounded-brand shadow-lg transition-all duration-700 ease-[cubic-bezier(0.25,1,0.5,1)] group-hover:-translate-x-8 group-hover:-translate-y-2 group-hover:-rotate-[4deg] opacity-0 group-hover:opacity-100 p-1.5 border border-brand-charcoal/10">
+                  <img
+                    src="https://res.cloudinary.com/dnevq4wek/image/upload/v1769101765/Screenshot_2026-01-22_223712_fkvtga.png"
+                    class="w-full h-full object-cover object-top rounded-sm" />
+                </div>
+                <div
+                  class="project-card cursor-pointer hover:!scale-[1.05] absolute inset-0 bg-white rounded-brand shadow-xl transition-all duration-700 ease-[cubic-bezier(0.25,1,0.5,1)] group-hover:scale-[1.03] group-hover:-translate-y-6 p-1.5 border border-brand-charcoal/10 z-10 block">
+                  <img
+                    src="https://res.cloudinary.com/dnevq4wek/image/upload/v1769101810/Screenshot_2026-01-22_223948_kuc7ft.png"
+                    class="w-full h-full object-cover object-top rounded-sm" />
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Project 2 -->
+          <div
+            class="group bg-brand-offwhite rounded-brand overflow-hidden grid lg:grid-cols-2 gap-0 border border-brand-charcoal/5">
+            <div class="lg:order-2 p-12 flex flex-col justify-center">
+              <div class="uppercase tracking-widest font-bold text-xs text-brand-charcoal/40 mb-4">E-Commerce Platform
+              </div>
+              <h3 class="text-3xl font-extrabold mb-6">UDBHAVA E-Commerce</h3>
+              <p class="text-brand-charcoal/70 mb-8 leading-relaxed">
+                Full-featured marketplace for Indian handicrafts with advanced filtering, cart management, and secure
+                authentication. Responsive design optimized for mobile commerce with seamless user experience.
+              </p>
+              <div class="flex flex-wrap gap-2 mb-8">
+                <span class="bg-white px-3 py-1 rounded-brand text-xs font-semibold">HTML/CSS</span>
+                <span class="bg-white px-3 py-1 rounded-brand text-xs font-semibold">JavaScript</span>
+                <span class="bg-white px-3 py-1 rounded-brand text-xs font-semibold">Node.js</span>
+              </div>
+              <div class="flex flex-wrap gap-6 items-center">
+                <a class="inline-flex items-center gap-2 font-bold group-hover:text-brand-yellow transition-colors"
+                  href="https://udbhava.onrender.com/" target="_blank">
+                  View Live Demo
+                  <svg fill="currentColor" height="20" viewbox="0 0 256 256" width="20"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L204.69,128,138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z">
+                    </path>
+                  </svg>
+                </a>
+                <a class="inline-flex items-center gap-2 font-bold text-brand-charcoal/60 hover:text-brand-charcoal transition-colors"
+                  href="https://github.com/Srikarsanka" target="_blank">
+                  View Source Code
+                </a>
+              </div>
+            </div>
+            <div
+              class="lg:order-1 bg-[radial-gradient(rgba(26,26,26,0.1)_1px,transparent_1px)] [background-size:16px_16px] bg-brand-charcoal/[0.02] lg:aspect-auto h-72 lg:h-auto flex items-center justify-center p-8 lg:p-12 relative z-0">
+              <div class="relative w-full aspect-video max-w-md mx-auto">
+                <div
+                  class="project-card cursor-pointer hover:!scale-[1.05] absolute inset-0 bg-white rounded-brand shadow-sm transition-all duration-700 ease-[cubic-bezier(0.25,1,0.5,1)] group-hover:translate-x-12 group-hover:translate-y-4 group-hover:rotate-[8deg] opacity-0 group-hover:opacity-100 p-1.5 border border-brand-charcoal/10">
+                  <img
+                    src="https://res.cloudinary.com/dnevq4wek/image/upload/v1769103831/74231624-7ea1-43d5-961e-e84cdf3c7da6.png"
+                    class="w-full h-full object-cover object-top rounded-sm" />
+                </div>
+                <div
+                  class="project-card cursor-pointer hover:!scale-[1.05] absolute inset-0 bg-white rounded-brand shadow-md transition-all duration-700 ease-[cubic-bezier(0.25,1,0.5,1)] group-hover:-translate-x-12 group-hover:translate-y-2 group-hover:-rotate-[6deg] opacity-0 group-hover:opacity-100 p-1.5 border border-brand-charcoal/10">
+                  <img
+                    src="https://res.cloudinary.com/dnevq4wek/image/upload/v1769103725/89142630-df9c-4440-92c7-15d0ea7c5fef.png"
+                    class="w-full h-full object-cover object-top rounded-sm" />
+                </div>
+                <div
+                  class="project-card cursor-pointer hover:!scale-[1.05] absolute inset-0 bg-white rounded-brand shadow-lg transition-all duration-700 ease-[cubic-bezier(0.25,1,0.5,1)] group-hover:translate-x-6 group-hover:-translate-y-4 group-hover:rotate-[3deg] opacity-0 group-hover:opacity-100 p-1.5 border border-brand-charcoal/10">
+                  <img
+                    src="https://res.cloudinary.com/dnevq4wek/image/upload/v1769103569/955a13fc-a4fe-43dc-b836-92a569b16477.png"
+                    class="w-full h-full object-cover object-top rounded-sm" />
+                </div>
+               
+              </div>
+            </div>
+          </div>
+          <!-- Project 3 -->
+          <div
+            class="group bg-brand-offwhite rounded-brand overflow-hidden grid lg:grid-cols-2 gap-0 border border-brand-charcoal/5 fade-in-up">
+            <div class="p-12 flex flex-col justify-center">
+              <div class="uppercase tracking-widest font-bold text-xs text-brand-charcoal/40 mb-4">Healthcare Platform
+              </div>
+              <h3 class="text-3xl font-extrabold mb-6">Hospital Management</h3>
+              <p class="text-brand-charcoal/70 mb-8 leading-relaxed">
+                Comprehensive healthcare platform with secure patient record management, appointment scheduling, and
+                role-based access control for doctors and administrators.
+              </p>
+              <div class="flex flex-wrap gap-2 mb-8">
+                <span class="bg-white px-3 py-1 rounded-brand text-xs font-semibold">HTML/CSS</span>
+                <span class="bg-white px-3 py-1 rounded-brand text-xs font-semibold">JavaScript</span>
+                <span class="bg-white px-3 py-1 rounded-brand text-xs font-semibold">PHP</span>
+                <span class="bg-white px-3 py-1 rounded-brand text-xs font-semibold">MySQL</span>
+              </div>
+              <div class="flex flex-wrap gap-6 items-center">
+                <a class="inline-flex items-center gap-2 font-bold group-hover:text-brand-yellow transition-colors"
+                  href="https://basavatarakamhospitalwebsite.vercel.app/" target="_blank">
+                  View Live Demo
+                  <svg fill="currentColor" height="20" viewbox="0 0 256 256" width="20"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L204.69,128,138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z">
+                    </path>
+                  </svg>
+                </a>
+                <a class="inline-flex items-center gap-2 font-bold text-brand-charcoal/60 hover:text-brand-charcoal transition-colors"
+                  href="https://github.com/Srikarsanka" target="_blank">
+                  View Source Code
+                </a>
+              </div>
+            </div>
+            <div
+              class="bg-[radial-gradient(rgba(26,26,26,0.1)_1px,transparent_1px)] [background-size:16px_16px] bg-brand-charcoal/[0.02] lg:aspect-auto h-72 lg:h-auto flex items-center justify-center p-8 lg:p-12 relative z-0">
+              <div class="relative w-full aspect-video max-w-md mx-auto">
+                <div
+                  class="project-card cursor-pointer hover:!scale-[1.05] absolute inset-0 bg-white rounded-brand shadow-sm transition-all duration-700 ease-[cubic-bezier(0.25,1,0.5,1)] group-hover:translate-x-12 group-hover:translate-y-4 group-hover:rotate-[8deg] opacity-0 group-hover:opacity-100 p-1.5 border border-brand-charcoal/10">
+                  <img
+                    src="https://res.cloudinary.com/dnevq4wek/image/upload/v1769105723/c2850a90-1805-4560-940e-09cf59567c05.png"
+                    class="w-full h-full object-cover object-top rounded-sm" />
+                </div>
+                <div
+                  class="project-card cursor-pointer hover:!scale-[1.05] absolute inset-0 bg-white rounded-brand shadow-md transition-all duration-700 ease-[cubic-bezier(0.25,1,0.5,1)] group-hover:-translate-x-12 group-hover:translate-y-2 group-hover:-rotate-[6deg] opacity-0 group-hover:opacity-100 p-1.5 border border-brand-charcoal/10">
+                  <img
+                    src="https://res.cloudinary.com/dnevq4wek/image/upload/v1769104589/ca8c5a39-2558-4253-94cf-eda709dbe7f8.png"
+                    class="w-full h-full object-cover object-top rounded-sm" />
+                </div>
+                <div
+                  class="project-card cursor-pointer hover:!scale-[1.05] absolute inset-0 bg-white rounded-brand shadow-lg transition-all duration-700 ease-[cubic-bezier(0.25,1,0.5,1)] group-hover:translate-x-6 group-hover:-translate-y-4 group-hover:rotate-[3deg] opacity-0 group-hover:opacity-100 p-1.5 border border-brand-charcoal/10">
+                  <img
+                    src="https://res.cloudinary.com/dnevq4wek/image/upload/v1769104680/c00c4154-e134-47ec-b761-82170a051aba.png"
+                    class="w-full h-full object-cover object-top rounded-sm" />
+                </div>
+                <div
+                  class="project-card cursor-pointer hover:!scale-[1.05] absolute inset-0 bg-white rounded-brand shadow-xl transition-all duration-700 ease-[cubic-bezier(0.25,1,0.5,1)] group-hover:scale-[1.03] group-hover:-translate-y-6 group-hover:-translate-x-4 p-1.5 border border-brand-charcoal/10 z-10 block">
+                  <img
+                    src="https://res.cloudinary.com/dnevq4wek/image/upload/v1769104633/ac6fcd55-0f4b-4ccd-ae2a-24f6556155a8.png"
+                    class="w-full h-full object-cover object-top rounded-sm" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- END: ProjectsSection -->
+    <!-- BEGIN: ContactSection -->
+    <section class="py-24 px-6 bg-brand-offwhite" id="contact">
+      <div class="max-w-4xl mx-auto text-center mb-16">
+        <h2 class="text-5xl font-extrabold mb-6">Let's <span class="text-brand-yellow">Connect</span></h2>
+        <p class="text-lg text-brand-charcoal/60">Ready to build something amazing? Let's create innovative solutions
+          together!</p>
+      </div>
+      <div class="max-w-7xl mx-auto grid lg:grid-cols-3 gap-12">
+        <div class="lg:col-span-1 space-y-8">
+          <div class="bg-white p-8 rounded-brand shadow-sm border border-brand-charcoal/5">
+            <h4 class="font-bold text-lg mb-6">Get In Touch</h4>
+            <div class="space-y-6">
+              <div class="flex items-start gap-4">
+                <div class="bg-brand-offwhite p-3 rounded-full">
+                  <svg fill="currentColor" height="20" viewbox="0 0 256 256" width="20"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M224,48H32a16,16,0,0,0-16,16V192a16,16,0,0,0,16,16H224a16,16,0,0,0,16-16V64A16,16,0,0,0,224,48ZM224,64l-96,64L32,64H224Zm0,128H32V80l96,64,96-64V192Z">
+                    </path>
+                  </svg>
+                </div>
+                <div>
+                  <div class="text-xs text-brand-charcoal/40 font-bold uppercase tracking-wider">Email</div>
+                  <div class="font-medium"><a href="mailto:sankasrikar@gmail.com"
+                      class="hover:text-brand-yellow transition-colors">sankasrikar@gmail.com</a></div>
+                </div>
+              </div>
+              <div class="flex items-start gap-4">
+                <div class="bg-brand-offwhite p-3 rounded-full">
+                  <svg fill="currentColor" height="20" viewbox="0 0 256 256" width="20"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M187.58,144.84l-32-16a8,8,0,0,0-8,.5l-14.69,9.8a40.55,40.55,0,0,1-16-16l9.8-14.69a8,8,0,0,0,.5-8l-16-32A8,8,0,0,0,104,64a40,40,0,0,0-40,40,88.1,88.1,0,0,0,88,88,40,40,0,0,0,40-40A8,8,0,0,0,187.58,144.84ZM152,176a72.08,72.08,0,0,1-72-72A24,24,0,0,1,99.29,80.46l11.48,23-10.11,15.16a8,8,0,0,0-.4,8.17,56.61,56.61,0,0,0,23.4,23.4,8,8,0,0,0,8.17-.4l15.16-10.11,23,11.48A24,24,0,0,1,152,176ZM128,24A104,104,0,0,0,36.18,176.88L24.83,210.93a16,16,0,0,0,20.24,20.24l34.05-11.35A104,104,0,1,0,128,24Zm0,192a87.87,87.87,0,0,1-44.06-11.81,8,8,0,0,0-6.54-.67L44,214l10.47-31.41a8,8,0,0,0-.67-6.54A88,88,0,1,1,128,216Z">
+                    </path>
+                  </svg>
+                </div>
+                <div>
+                  <div class="text-xs text-brand-charcoal/40 font-bold uppercase tracking-wider">WhatsApp</div>
+                  <div class="font-medium"><a
+                      href="https://wa.me/918639157722?text=Hi%20Srikar!%20I%20saw%20your%20amazing%20portfolio..."
+                      target="_blank" class="hover:text-brand-yellow transition-colors">+91 86391 57722</a></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="bg-brand-charcoal text-white p-8 rounded-brand shadow-sm">
+            <h4 class="font-bold text-lg mb-4 text-brand-yellow">Location</h4>
+            <p class="text-sm text-white/60 mb-2">Chennai, India</p>
+            <p class="text-sm text-white/60">Available for full-time positions, internships, and collaborative projects.
+            </p>
+          </div>
+        </div>
+        <div class="lg:col-span-2">
+          <form id="contact-form"
+            class="bg-white p-10 rounded-brand shadow-sm border border-brand-charcoal/5 space-y-6">
+            <input type="hidden" name="access_key" value="a59f1daa-b5fe-4abe-a42c-9d1bcee8afa2">
+            <div class="grid md:grid-cols-2 gap-6">
+              <div>
+                <label class="block text-sm font-bold mb-2" for="name">Your Name</label>
+                <input
+                  class="w-full bg-brand-offwhite border-none rounded-brand focus:ring-2 focus:ring-brand-yellow px-4 py-3"
+                  id="name" name="name" placeholder="John Doe" type="text" required />
+              </div>
+              <div>
+                <label class="block text-sm font-bold mb-2" for="email">Your Email</label>
+                <input
+                  class="w-full bg-brand-offwhite border-none rounded-brand focus:ring-2 focus:ring-brand-yellow px-4 py-3"
+                  id="email" name="email" placeholder="john@example.com" type="email" required />
+              </div>
+            </div>
+            <div>
+              <label class="block text-sm font-bold mb-2" for="subject">Subject</label>
+              <input
+                class="w-full bg-brand-offwhite border-none rounded-brand focus:ring-2 focus:ring-brand-yellow px-4 py-3"
+                id="subject" name="subject" placeholder="What is this regarding?" type="text" />
+            </div>
+            <div>
+              <label class="block text-sm font-bold mb-2" for="message">Message</label>
+              <textarea
+                class="w-full bg-brand-offwhite border-none rounded-brand focus:ring-2 focus:ring-brand-yellow px-4 py-3"
+                id="message" name="message" placeholder="Tell me about your project..." rows="5" required></textarea>
+            </div>
+            <button
+              class="w-full bg-brand-charcoal text-white font-bold py-4 rounded-brand hover:bg-brand-charcoal/90 transition-all flex items-center justify-center gap-2"
+              type="submit">
+              Send Message
+              <svg fill="currentColor" height="20" viewbox="0 0 256 256" width="20" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M227.32,28.68a16,16,0,0,0-15.66-4.08l-.1,0L31.58,82.84a16,16,0,0,0-2.49,29.8L102.12,142,114,215.07a16,16,0,0,0,29.8,2.49L231.4,44.44l0-.1A16,16,0,0,0,227.32,28.68ZM138.39,211,126.3,136.19l73.37-73.37a8,8,0,0,0-11.32-11.32L95.8,124.87l-59.5-27,175.08-58.36Z">
+                </path>
+              </svg>
+            </button>
+          </form>
+          <div id="form-result" class="mt-6 text-center font-bold text-sm"></div>
+        </div>
+      </div>
+    </section>
+    <!-- END: ContactSection -->
+  </main>
+  <!-- BEGIN: MainFooter -->
+  <footer class="py-12 px-6 bg-brand-offwhite border-t border-brand-charcoal/5">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-8">
+      <div class="flex items-center gap-2">
+        <div class="w-6 h-6 rounded-full bg-brand-yellow flex items-center justify-center overflow-hidden">
+          <div class="w-full h-full bg-brand-charcoal translate-x-1/2"></div>
+        </div>
+        <span class="font-bold tracking-tight">SRIKAR</span>
+      </div>
+      <p class="text-sm text-brand-charcoal/40">© 2025 Sanka Srikar. All rights reserved.</p>
+      <div class="flex gap-6">
+        <a class="text-brand-charcoal/60 hover:text-brand-charcoal transition-colors font-semibold"
+          href="https://linkedin.com/in/srikar-sanka-987104294" target="_blank">LinkedIn</a>
+        <a class="text-brand-charcoal/60 hover:text-brand-charcoal transition-colors font-semibold"
+          href="https://github.com/Srikarsanka" target="_blank">GitHub</a>
+        <a class="text-brand-charcoal/60 hover:text-brand-charcoal transition-colors font-semibold"
+          href="mailto:sankasrikar@gmail.com">Email</a>
+      </div>
+    </div>
+  </footer>
+  <!-- END: MainFooter -->
+  <script data-purpose="scroll-animations">
+    // Simple observer for fade-in elements
+    const observerOptions = {
+      threshold: 0.1
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, observerOptions);
+
+    document.querySelectorAll('section, .fade-in-up').forEach(el => {
+      el.classList.add('fade-in-up');
+      observer.observe(el);
+    });
+
+    // Project Card Fan Interactivity
+    document.addEventListener("DOMContentLoaded", () => {
+      let highestZ = 50;
+      document.querySelectorAll('.project-card').forEach(card => {
+        card.addEventListener('click', function (e) {
+          e.preventDefault();
+          highestZ++;
+          this.style.zIndex = highestZ;
+        });
+      });
+    });
+
+    // Contact Form Submission (Web3Forms)
+    const contactForm = document.getElementById('contact-form');
+    const resultDiv = document.getElementById('form-result');
+
+    if (contactForm) {
+      contactForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        const submitBtn = contactForm.querySelector('button[type="submit"]');
+        const originalBtnHtml = submitBtn.innerHTML;
+
+        resultDiv.innerHTML = '<span class="text-brand-charcoal/60">Sending message...</span>';
+        submitBtn.disabled = true;
+        submitBtn.innerHTML = 'Sending...';
+
+        const formData = new FormData(contactForm);
+        const object = Object.fromEntries(formData);
+        const json = JSON.stringify(object);
+
+        fetch('https://api.web3forms.com/submit', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'Accept': 'application/json'
+          },
+          body: json
+        })
+          .then(async (response) => {
+            let jsonResponse = await response.json();
+            if (response.status == 200) {
+              resultDiv.innerHTML = '<span class="text-green-600">Message sent successfully!</span>';
+            } else {
+              resultDiv.innerHTML = `<span class="text-red-500">${jsonResponse.message}</span>`;
+            }
+          })
+          .catch(error => {
+            resultDiv.innerHTML = '<span class="text-red-500">Something went wrong. Please try again.</span>';
+          })
+          .then(function () {
+            contactForm.reset();
+            setTimeout(() => {
+              submitBtn.disabled = false;
+              submitBtn.innerHTML = originalBtnHtml;
+              resultDiv.innerHTML = '';
+            }, 4000);
+          });
+      });
+    }
+  </script>
+</body>
+
+</html>
